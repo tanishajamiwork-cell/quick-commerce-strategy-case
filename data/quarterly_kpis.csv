@@ -1,0 +1,15 @@
+company,quarter,quarter_end,nov_cr,gov_cr,adj_ebitda_cr,contribution_margin_pct_gov,stores_exit,orders_mn,aov_inr,monthly_transacting_users_mn,derived_fields,source
+Blinkit,Q4FY25,2025-03-31,7362,,-178,,,,,13.7,,https://inc42.com/?p=556267 ; https://entrackr.com/analysis/eternals-reality-check-blinkits-thin-margins-and-districts-losses-11777148
+Blinkit,Q1FY26,2025-06-30,9201,,-162,,1544,,,,nov_cr from Q1FY27 NOV / 1.862 (86.2% YoY); stores_exit = 1816 - 272 Q2 additions,https://www.indmoney.com/blog/stocks/eternal-vs-swiggy-comparison ; https://inc42.com/buzz/blinkit-q2-fy26-adjusted-ebitda-loss-declines-4-qoq-to-inr-156-cr/
+Blinkit,Q2FY26,2025-09-30,11679,,-156,,1816,,,,nov_cr from Q2FY27 NOV / 1.793 (79.3% YoY),https://inc42.com/buzz/blinkit-q2-fy26-adjusted-ebitda-loss-declines-4-qoq-to-inr-156-cr/ ; https://www.multibagg.ai/market-pulse/articles/eternal-q2fy27-f940c7d5-5973-48a2-ba13-73cfc845335e
+Blinkit,Q3FY26,2025-12-31,13300,,4,,2027,,,,stores_exit = 2243 - 216 Q4 additions,https://inc42.com/?p=556267
+Blinkit,Q4FY26,2026-03-31,14386,,37,,2243,,525,27.2,,https://inc42.com/?p=556267 ; https://entrackr.com/analysis/eternals-reality-check-blinkits-thin-margins-and-districts-losses-11777148
+Blinkit,Q1FY27,2026-06-30,17132,,102,,2443,,,,,https://inc42.com/?p=565499 ; https://www.indmoney.com/blog/stocks/eternal-vs-swiggy-comparison
+Blinkit,Q2FY27,2026-09-30,20940,,184,,2751,398.9,525,37.0,,https://www.multibagg.ai/market-pulse/articles/eternal-q2fy27-f940c7d5-5973-48a2-ba13-73cfc845335e
+Instamart,Q4FY25,2025-03-31,3548,4669,-840,-5.6,1021,88.6,527,9.8,gov_cr = orders x AOV; nov_cr = GOV x 76%,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf
+Instamart,Q1FY26,2025-06-30,4185,5655,-896,-4.6,1062,92.4,612,11.1,gov_cr = orders x AOV; nov_cr = GOV x 74%,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf ; https://inc42.com/?p=536708
+Instamart,Q2FY26,2025-09-30,4918,7022,-849,-2.6,1102,100.8,697,12.0,nov_cr = GOV x 70%,https://inc42.com/?p=536708 ; https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf
+Instamart,Q3FY26,2025-12-31,5477,7937,-908,-2.45,1136,106.4,746,12.8,gov_cr = orders x AOV; nov_cr = GOV x 69%; CM implied by +65bps QoQ,https://inc42.com/?p=546718 ; https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf
+Instamart,Q4FY26,2026-03-31,5675,7881,-858,-1.8,1143,112.6,700,13.3,,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf
+Instamart,Q1FY27,2026-06-30,5817,7907,-778,-0.2,1171,115.0,,14.0,,https://www.swiggy.com/corporate/press-release/swiggy-eyes-₹10000-cr-adj-ebitda-by-fy31-backed-by-affordability-in-food-and-differentiated-instamart-strategy/ ; https://inc42.com/?p=566455
+Instamart,Q2FY27,2026-09-30,6954,9227,-895,-1.0,1240,,,,gov_cr = adj EBITDA / 9.7% margin,https://www.businesstoday.in/markets/trending-stocks/story/swiggy-q2-results-loss-narrows-to-rs-922-cr-revenue-jumps-36-instamart-loss-at-rs-895-cr-563095-2026-10-22

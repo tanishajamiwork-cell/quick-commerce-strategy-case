@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------------------
+# Quick-commerce strategy case: model assumptions.
+# Reported figures live in data/*.csv with a source URL on every row.
+# This file holds only the FORWARD-LOOKING assumptions used in the
+# Instamart path-to-profitability model. All amounts in INR crore.
+# ---------------------------------------------------------------------------
+
+seed: 7
+
+# Starting point: Instamart, Q2 FY27 (quarter ended 30 Sep 2026)
+start:
+  quarter: Q2FY27
+  gov_cr: 9227
+  contribution_margin_pct: -1.0      # % of GOV
+  below_cm_costs_cr: 803             # adj. EBITDA minus contribution: tech, corporate, brand marketing, store-network overheads
+
+# Swiggy's parent-level cash buffer used to judge funding capacity
+funding:
+  swiggy_cash_after_qip_cr: 17000    # reported after the Dec 2025 INR 10,000 Cr QIP (Business Standard, 14 Dec 2025)
+  instamart_share_of_losses_since: 0.9  # Instamart has been ~all of Swiggy's adj. EBITDA loss since; used only for context
+
+horizon_quarters: 20                 # 5 years
+
+# Deterministic scenarios (per quarter)
+scenarios:
+  management_case:                   # what Swiggy's Capital Markets Day (Aug 2026) implies: 2.5x scale and CM ~4%+
+    gov_growth_qoq: 0.08
+    cm_gain_pp_per_qtr: 0.60
+    cm_ceiling_pct: 5.0
+    below_cm_cost_growth_qoq: 0.02
+  base_case:                         # continues the trailing-4-quarter trends
+    gov_growth_qoq: 0.07             # Q2FY27 GOV +31% YoY ~ 7% per quarter
+    cm_gain_pp_per_qtr: 0.40
+    cm_ceiling_pct: 4.5
+    below_cm_cost_growth_qoq: 0.035
+  bear_case:                         # competition forces discounts; overheads keep rising
+    gov_growth_qoq: 0.05
+    cm_gain_pp_per_qtr: 0.20
+    cm_ceiling_pct: 3.0
+    below_cm_cost_growth_qoq: 0.045
+
+# Monte Carlo: triangular (low, mode, high)
+monte_carlo:
+  n_simulations: 20000
+  gov_growth_qoq:           [0.03, 0.07, 0.10]
+  cm_gain_pp_per_qtr:       [0.10, 0.40, 0.80]
+  cm_ceiling_pct:           [2.5, 4.5, 5.5]
+  below_cm_cost_growth_qoq: [0.00, 0.035, 0.05]
