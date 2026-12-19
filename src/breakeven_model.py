@@ -1,21 +1,7 @@
-"""Instamart path-to-profitability model.
+"""Instamart break-even model.
 
-The logic is a simple two-layer P&L:
-
-    Adj. EBITDA = Contribution margin % x GOV  -  Below-contribution costs
-
-* Contribution margin (CM) is earned per order, so it scales with GOV.
-* Below-contribution costs (technology, corporate overheads, brand marketing,
-  network costs) are largely fixed in the short run, but have been growing
-  about 4-5% a quarter.
-
-Break-even happens when CM% x GOV covers those costs. The model rolls this
-forward quarter by quarter and reports:
-  * the quarter in which adj. EBITDA turns positive
-  * the cumulative losses until then (the cash Swiggy must fund)
-
-It is run for three deterministic scenarios and then as a Monte Carlo
-simulation over the four drivers.
+adj. EBITDA = CM% x GOV - costs below contribution, rolled forward quarter by
+quarter for three scenarios and a Monte Carlo.
 """
 import numpy as np
 import pandas as pd

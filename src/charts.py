@@ -1,4 +1,5 @@
-"""Charts (static PNG, light background). Fixed colours: Blinkit = blue, Instamart = orange, Zepto = aqua."""
+"""Charts used in the README.
+"""
 from pathlib import Path
 
 import matplotlib

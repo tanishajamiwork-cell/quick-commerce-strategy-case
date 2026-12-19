@@ -1,18 +1,4 @@
-"""Historical KPI analysis of Blinkit, Instamart and Zepto from reported figures.
-
-Every input row in data/quarterly_kpis.csv carries its source URL. Fields that
-had to be derived (for example, GOV = orders x AOV) are listed in the
-`derived_fields` column, so a reader can tell reported numbers from computed ones.
-
-Metric definitions
-------------------
-GOV  Gross order value: total value of orders including taxes, fees and discounts.
-NOV  Net order value: GOV minus taxes and customer discounts. Eternal reports
-     Blinkit on NOV; Swiggy historically reported Instamart on GOV. NOV is used to
-     compare the two, because it is the closest to what the customer actually pays.
-Adj. EBITDA  Company-defined EBITDA excluding ESOP costs and some one-offs.
-Contribution margin  What is left from each order after the variable costs of
-     fulfilling it (delivery, packaging, payment, store-level costs, discounts).
+"""KPIs for Blinkit, Instamart and Zepto from the reported numbers in data/.
 """
 from pathlib import Path
 
@@ -52,11 +38,7 @@ def kpis(q: pd.DataFrame) -> pd.DataFrame:
 
 
 def incremental_margin(k: pd.DataFrame, start="Q2FY26", end="Q2FY27") -> pd.DataFrame:
-    """Change in adj. EBITDA divided by change in NOV over the last four quarters.
-
-    This is a simple test of operating leverage: of every extra rupee of NOV
-    added over the year, how much reached EBITDA?
-    """
+    """Change in adj. EBITDA divided by change in NOV over the last four quarters."""
     rows = []
     for co, g in k.groupby("company"):
         a, b = g.set_index("quarter").loc[start], g.set_index("quarter").loc[end]
